@@ -1,0 +1,9 @@
+.weather {
+  /* background-color: #ffffff; */
+  /* color: #000000; */
+  font-family: 'Arial, sans-serif';
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+/* bg-white text-black */

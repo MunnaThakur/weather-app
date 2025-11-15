@@ -1,0 +1,13 @@
+.btn{
+  background-color: #3b82f6;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  color: white;
+  margin-left: 0.125rem;
+  cursor: pointer;
+}
+.btn:hover{
+  background-color: #2563eb;
+}
+
+/* bg-blue-600 px-3 py-2.5 rounded-r-md text-white ml-0.5 hover:bg-blue-700 cursor-pointer */
